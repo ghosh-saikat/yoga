@@ -229,9 +229,6 @@
   .ms-auto {
     margin-inline-start: auto;
   }
-  .mt-7 {
-    margin-top: calc(var(--spacing) * 7);
-  }
   .mt-7\.5 {
     margin-top: calc(var(--spacing) * 7.5);
   }
@@ -283,9 +280,6 @@
   .inline-block {
     display: inline-block;
   }
-  .table {
-    display: table;
-  }
   .h-\[2px\] {
     height: 2px;
   }
@@ -310,17 +304,11 @@
   .w-full {
     width: 100%;
   }
-  .max-w-142 {
-    max-width: calc(var(--spacing) * 142);
-  }
   .max-w-142\.5 {
     max-width: calc(var(--spacing) * 142.5);
   }
   .max-w-310 {
     max-width: calc(var(--spacing) * 310);
-  }
-  .max-w-317 {
-    max-width: calc(var(--spacing) * 317);
   }
   .max-w-317\.5 {
     max-width: calc(var(--spacing) * 317.5);
@@ -343,14 +331,8 @@
   .max-w-\[1240px\] {
     max-width: 1240px;
   }
-  .border-collapse {
-    border-collapse: collapse;
-  }
   .cursor-pointer {
     cursor: pointer;
-  }
-  .resize {
-    resize: both;
   }
   .flex-wrap {
     flex-wrap: wrap;
@@ -385,10 +367,6 @@
   .rounded-xs {
     border-radius: var(--radius-xs);
   }
-  .border {
-    border-style: var(--tw-border-style);
-    border-width: 1px;
-  }
   .border-\[2px\] {
     border-style: var(--tw-border-style);
     border-width: 2px;
@@ -408,32 +386,11 @@
   .bg-white {
     background-color: var(--color-white);
   }
-  .bg-\[url\(\'\/assets\/Banner-img\.png\'\)\] {
-    background-image: url('/assets/Banner-img.png');
-  }
-  .bg-\[url\(\'\/assets\/Bannerimg\.png\'\)\] {
-    background-image: url('/assets/Bannerimg.png');
-  }
-  .bg-\[url\(\'\/assets\/aboutus-img\.png\'\)\] {
-    background-image: url('/assets/aboutus-img.png');
-  }
   .bg-\[url\(\'\/assets\/aboutusimg\.png\'\)\] {
     background-image: url('/assets/aboutusimg.png');
   }
   .bg-\[url\(\'\/assets\/bannerimg\.png\'\)\] {
     background-image: url('/assets/bannerimg.png');
-  }
-  .bg-\[url\(\'E\:\\Desktop\\webskitters\\Yoga-psd\\assets\\bannerimg\.png\'\)\] {
-    background-image: url('E:\Desktop\webskitters\Yoga-psd\assets\bannerimg.png');
-  }
-  .bg-\[url\(\'assets\/bannerimg\.png\'\)\] {
-    background-image: url('assets/bannerimg.png');
-  }
-  .bg-\[url\(\'assets\\bannerimg\.png\'\)\] {
-    background-image: url('assets\bannerimg.png');
-  }
-  .bg-\[url\(\'bannerimg\.png\'\)\] {
-    background-image: url('bannerimg.png');
   }
   .bg-cover {
     background-size: cover;
@@ -450,14 +407,8 @@
   .object-cover {
     object-fit: cover;
   }
-  .p-1 {
-    padding: calc(var(--spacing) * 1);
-  }
   .p-1\.25 {
     padding: calc(var(--spacing) * 1.25);
-  }
-  .p-7 {
-    padding: calc(var(--spacing) * 7);
   }
   .p-7\.5 {
     padding: calc(var(--spacing) * 7.5);
@@ -468,14 +419,8 @@
   .p-\[20px\] {
     padding: 20px;
   }
-  .px-3 {
-    padding-inline: calc(var(--spacing) * 3);
-  }
   .px-3\.75 {
     padding-inline: calc(var(--spacing) * 3.75);
-  }
-  .px-8 {
-    padding-inline: calc(var(--spacing) * 8);
   }
   .px-8\.75 {
     padding-inline: calc(var(--spacing) * 8.75);
@@ -491,9 +436,6 @@
   }
   .px-\[55px\] {
     padding-inline: 55px;
-  }
-  .py-2 {
-    padding-block: calc(var(--spacing) * 2);
   }
   .py-2\.5 {
     padding-block: calc(var(--spacing) * 2.5);
@@ -592,127 +534,18 @@
   .italic {
     font-style: italic;
   }
-  .underline {
-    text-decoration-line: underline;
-  }
   .shadow-xl {
     --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
     box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-  }
-  .outline {
-    outline-style: var(--tw-outline-style);
-    outline-width: 1px;
   }
   .outline-1 {
     outline-style: var(--tw-outline-style);
     outline-width: 1px;
   }
-  .hover\:scale-2 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 2%;
-        --tw-scale-y: 2%;
-        --tw-scale-z: 2%;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-20 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 20%;
-        --tw-scale-y: 20%;
-        --tw-scale-z: 20%;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-x-\[0\.5\] {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 0.5;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-x-\[0\.7\] {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 0.7;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-x-\[1\.5\] {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 1.5;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-x-\[1\] {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-x: 1;
-        scale: var(--tw-scale-x) var(--tw-scale-y);
-      }
-    }
-  }
-  .hover\:scale-z-50 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-scale-z: 50%;
-        scale: var(--tw-scale-x) var(--tw-scale-y) var(--tw-scale-z);
-      }
-    }
-  }
-  .hover\:scale-\[-1\.5\] {
-    &:hover {
-      @media (hover: hover) {
-        scale: -1.5;
-      }
-    }
-  }
-  .hover\:scale-\[0\.8\] {
-    &:hover {
-      @media (hover: hover) {
-        scale: 0.8;
-      }
-    }
-  }
   .hover\:scale-\[0\.9\] {
     &:hover {
       @media (hover: hover) {
         scale: 0.9;
-      }
-    }
-  }
-  .hover\:scale-\[1\.5\] {
-    &:hover {
-      @media (hover: hover) {
-        scale: 1.5;
-      }
-    }
-  }
-  .hover\:rounded-2xl {
-    &:hover {
-      @media (hover: hover) {
-        border-radius: var(--radius-2xl);
-      }
-    }
-  }
-  .hover\:bg-\[\#9b315d\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #9b315d;
-      }
-    }
-  }
-  .hover\:bg-\[\#e2c6d2\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #e2c6d2;
       }
     }
   }
@@ -727,69 +560,6 @@
     &:hover {
       @media (hover: hover) {
         background-color: #ef77aa;
-      }
-    }
-  }
-  .hover\:bg-\[\#f1f1f100\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #f1f1f100;
-      }
-    }
-  }
-  .hover\:bg-\[\#fff\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #fff;
-      }
-    }
-  }
-  .hover\:bg-\[\#ffff\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: #ffff;
-      }
-    }
-  }
-  .hover\:bg-\[hsla\(0\,0\%\,95\%\,0\)\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: hsla(0,0%,95%,0);
-      }
-    }
-  }
-  .hover\:bg-\[rgba\(241\,241\,241\,0\.49\)\] {
-    &:hover {
-      @media (hover: hover) {
-        background-color: rgba(241,241,241,0.49);
-      }
-    }
-  }
-  .hover\:bg-black {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-black);
-      }
-    }
-  }
-  .hover\:bg-mauve-50 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-mauve-50);
-      }
-    }
-  }
-  .hover\:bg-pink-200 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-pink-200);
-      }
-    }
-  }
-  .hover\:bg-pink-400 {
-    &:hover {
-      @media (hover: hover) {
-        background-color: var(--color-pink-400);
       }
     }
   }
@@ -814,50 +584,6 @@
       }
     }
   }
-  .hover\:opacity-10 {
-    &:hover {
-      @media (hover: hover) {
-        opacity: 10%;
-      }
-    }
-  }
-  .hover\:opacity-20 {
-    &:hover {
-      @media (hover: hover) {
-        opacity: 20%;
-      }
-    }
-  }
-  .hover\:opacity-50 {
-    &:hover {
-      @media (hover: hover) {
-        opacity: 50%;
-      }
-    }
-  }
-  .hover\:opacity-80 {
-    &:hover {
-      @media (hover: hover) {
-        opacity: 80%;
-      }
-    }
-  }
-  .hover\:opacity-90 {
-    &:hover {
-      @media (hover: hover) {
-        opacity: 90%;
-      }
-    }
-  }
-  .hover\:shadow-xl\/30 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-alpha: 30%;
-        --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, oklab(from rgb(0 0 0 / 0.1) l a b / 30%)), 0 8px 10px -6px var(--tw-shadow-color, oklab(from rgb(0 0 0 / 0.1) l a b / 30%));
-        box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-      }
-    }
-  }
   .hover\:shadow-xl\/100 {
     &:hover {
       @media (hover: hover) {
@@ -867,104 +593,11 @@
       }
     }
   }
-  .hover\:shadow-2xl {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
-        box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
-      }
-    }
-  }
-  .hover\:shadow-amber-50 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-color: oklch(98.7% 0.022 95.277);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-shadow-color: color-mix(in oklab, var(--color-amber-50) var(--tw-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:shadow-black {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-color: #000;
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-shadow-color: color-mix(in oklab, var(--color-black) var(--tw-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:shadow-cyan-500\/50 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-color: color-mix(in srgb, oklch(71.5% 0.143 215.221) 50%, transparent);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-shadow-color: color-mix(in oklab, color-mix(in oklab, var(--color-cyan-500) 50%, transparent) var(--tw-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:shadow-mauve-50 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-color: oklch(98.5% 0 0);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-shadow-color: color-mix(in oklab, var(--color-mauve-50) var(--tw-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:shadow-mauve-700 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-shadow-color: oklch(36.4% 0.029 323.89);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-shadow-color: color-mix(in oklab, var(--color-mauve-700) var(--tw-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:text-shadow-xs\/100 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-text-shadow-alpha: 100%;
-        text-shadow: 0px 1px 1px var(--tw-text-shadow-color, oklab(from rgb(0 0 0 / 0.2) l a b / 100%));
-      }
-    }
-  }
   .hover\:text-shadow-xs\/700 {
     &:hover {
       @media (hover: hover) {
         --tw-text-shadow-alpha: 700%;
         text-shadow: 0px 1px 1px var(--tw-text-shadow-color, oklab(from rgb(0 0 0 / 0.2) l a b / 700%));
-      }
-    }
-  }
-  .hover\:text-shadow-2xs {
-    &:hover {
-      @media (hover: hover) {
-        text-shadow: 0px 1px 0px var(--tw-text-shadow-color, rgb(0 0 0 / 0.15));
-      }
-    }
-  }
-  .hover\:text-shadow-neutral-200 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-text-shadow-color: oklch(92.2% 0 0);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-text-shadow-color: color-mix(in oklab, var(--color-neutral-200) var(--tw-text-shadow-alpha), transparent);
-        }
-      }
-    }
-  }
-  .hover\:text-shadow-neutral-700 {
-    &:hover {
-      @media (hover: hover) {
-        --tw-text-shadow-color: oklch(37.1% 0 0);
-        @supports (color: color-mix(in lab, red, red)) {
-          --tw-text-shadow-color: color-mix(in oklab, var(--color-neutral-700) var(--tw-text-shadow-alpha), transparent);
-        }
       }
     }
   }
@@ -1145,21 +778,6 @@
   inherits: false;
   initial-value: solid;
 }
-@property --tw-scale-x {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
-@property --tw-scale-y {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
-@property --tw-scale-z {
-  syntax: "*";
-  inherits: false;
-  initial-value: 1;
-}
 @property --tw-text-shadow-color {
   syntax: "*";
   inherits: false;
@@ -1189,9 +807,6 @@
       --tw-ring-offset-color: #fff;
       --tw-ring-offset-shadow: 0 0 #0000;
       --tw-outline-style: solid;
-      --tw-scale-x: 1;
-      --tw-scale-y: 1;
-      --tw-scale-z: 1;
       --tw-text-shadow-color: initial;
       --tw-text-shadow-alpha: 100%;
     }
