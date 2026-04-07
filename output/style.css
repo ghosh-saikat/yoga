@@ -420,6 +420,9 @@
   .bg-\[url\(\'\/assets\/aboutusimg\.png\'\)\] {
     background-image: url('/assets/aboutusimg.png');
   }
+  .bg-\[url\(\'\/assets\/bannerimg\.png\'\)\] {
+    background-image: url('/assets/bannerimg.png');
+  }
   .bg-cover {
     background-size: cover;
   }
