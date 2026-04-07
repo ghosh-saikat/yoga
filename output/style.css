@@ -408,6 +408,9 @@
   .bg-white {
     background-color: var(--color-white);
   }
+  .bg-\[url\(\'\.\.\/assets\/bannerimg\.png\'\)\] {
+    background-image: url('../assets/bannerimg.png');
+  }
   .bg-\[url\(\'\.\/assets\/bannerimg\.png\'\)\] {
     background-image: url('./assets/bannerimg.png');
   }
