@@ -423,6 +423,18 @@
   .bg-\[url\(\'\/assets\/bannerimg\.png\'\)\] {
     background-image: url('/assets/bannerimg.png');
   }
+  .bg-\[url\(\'E\:\\Desktop\\webskitters\\Yoga-psd\\assets\\bannerimg\.png\'\)\] {
+    background-image: url('E:\Desktop\webskitters\Yoga-psd\assets\bannerimg.png');
+  }
+  .bg-\[url\(\'assets\/bannerimg\.png\'\)\] {
+    background-image: url('assets/bannerimg.png');
+  }
+  .bg-\[url\(\'assets\\bannerimg\.png\'\)\] {
+    background-image: url('assets\bannerimg.png');
+  }
+  .bg-\[url\(\'bannerimg\.png\'\)\] {
+    background-image: url('bannerimg.png');
+  }
   .bg-cover {
     background-size: cover;
   }
