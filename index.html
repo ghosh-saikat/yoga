@@ -5,27 +5,39 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Yoga-Website</title>
 
-    <!-- Link Swiper's CSS -->
+    <!-- ------------------Link Swiper's CSS ------------------------------>
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
     />
 
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+
     <link rel="stylesheet" href="./output/style.css" />
   </head>
-  <body>
+  <body class="font-brevia">
     <header class="fixed top-0 left-0 right-0 w-full z-50">
       <div>
         <div class="container max-w-317.5 mx-auto px-3.75">
           <nav class="flex items-center justify-between">
-            <div class="nav-logo">
+            <div class="nav-logo relative z-999">
               <a href="#">
                 <img src="./assets/logo.png" alt="" />
               </a>
             </div>
 
-            <div class="navbar-collapse flex items-center ms-auto">
-              <ul class="flex items-center justify-center max-lg:hidden">
+            <!-- <div class="navbar-toggler">
+              <span class="navbar-toggler-icon"></span>
+            </div> -->
+
+            <div class="navbar-collapse flex items-center">
+              <ul
+                id="mobile_menu"
+                class="hidden md:flex md:static md:w-auto md:h-auto md:flex-row absolute top-full inset-x-0 w-full md:bg-transparent bg-black flex-col items-center justify-center gap-6 text-white z-50 py-6 text-center"
+              >
                 <li class="nav-links mx-10 md:mx-5 hover:text-[#ef77aa]">
                   <a href="#" class=" ">HOME</a>
                 </li>
@@ -39,10 +51,16 @@
                   <a href="#">CONTACT US</a>
                 </li>
               </ul>
-              <div class="hamburger max-lg:block">
-                <a href="#">
-                  <img src="./assets/humburger.png" alt="" />
-                </a>
+              <!-- <div class="hamburger cursor-pointer">
+                <a class="inline-block" href="#"> </a>
+                <ion-icon
+                  onclick="onToggleMenu(this)"
+                  name="menu"
+                  class="text-[#9b315d] text-4xl"
+                ></ion-icon>
+              </div> -->
+              <div id="hamburger" class="hamburger cursor-pointer">
+                <img src="./assets/humburger.png" alt="" />
               </div>
             </div>
           </nav>
@@ -50,10 +68,10 @@
       </div>
     </header>
     <main>
-      <!-------------------------BAnner section-------------------->
+      <!-------------------------Banner section-------------------->
 
       <section
-        class="banner-section relative bg-[url('../assets/bannerimg.png')] bg-no-repeat bg-cover bg-center md:bg-auto bg min-h-screen"
+        class="banner-section relative min-h-screen bg-cover bg-center bg-no-repeat bg-[image:var(--bg-banner)]"
       >
         <div
           class="banner-cntn flex items-center justify-end pt-40 pb-50 max-lg:justify-center"
@@ -62,7 +80,9 @@
             <h1 class="text-[62px] max-lg:text-4xl">
               YOGA <span class="bg-[#9b315d] p-1.25 rounded-xs">CLASSES</span>
             </h1>
-            <h2 class="text-[32px] text-[#9b315d] mt-[30px]">Body Harmony</h2>
+            <h2 class="text-[32px] text-[#9b315d] mt-[30px] font-brevia">
+              Body Harmony
+            </h2>
             <p class="max-w-[485px]">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua. Quis
@@ -79,7 +99,8 @@
         </div>
       </section>
 
-      <!----------------------------Philosophy-section------------------------->
+      <!-------------------------------Philosophy-section------------------------->
+
       <section class="philosophy-section py-[105px] bg-[#f5f5f5]">
         <div class="container max-w-310 px-3.75 mx-auto w-full">
           <div
@@ -580,7 +601,7 @@
       <!------------------------------About-us-section----------------------------->
 
       <section
-        class="aboutus-section py-[143px] bg-[url('/assets/aboutusimg.png')] bg-no-repeat bg-cover bg-center"
+        class="aboutus-section py-[143px] bg-[image:var(--bg-aboutus)] bg-no-repeat bg-cover bg-center"
       >
         <div class="text-white text-center max-w-[553px] mx-auto">
           <h2 class="text-[62px] mb-[40px] max-md:text-[32px]">
@@ -727,6 +748,14 @@
 
     <!-- Swiper JS -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+    <!-----Jquery cdn-->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+      integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    ></script>
 
     <script src="./JS/index.js"></script>
   </body>

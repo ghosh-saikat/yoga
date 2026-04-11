@@ -1,1 +1,71 @@
+@import url("E:\Desktop\webskitters\Yoga-psd\Fonts\brevia-font-family\HvDTrial_Brevia-Medium-BF6493a40658743.otf");
 @import "tailwindcss";
+
+@theme {
+  --font-poppins: "Poppins", sans-serif;
+  --font-brevia: "Brevia", sans-serif;
+  --bg-banner: url("../assets/bannerimg.png");
+  --bg-aboutus: url("../assets/aboutusimg.png");
+}
+
+/* @layer {
+max-md:absolute max-md:min-h-[50vh] max-md:top-0 max-md:left-0 max-md:w-full 
+flex items-center ms-auto max-md:items-center max-md:justify-center max-md:flex-col max-md:gap-[20px]  
+.navbar-toggler {
+    border: none;
+    padding: 8px;
+    position: relative;
+    z-index: 9999;
+    padding: 0;
+    margin: 0;
+    left: 1px;
+  }
+  .navbar-toggler:focus {
+    outline: none;
+    box-shadow: none;
+  }
+  .navbar-toggler-icon {
+    height: 2px;
+    width: 30px;
+    background: black;
+    transition: 0.5s linear;
+    position: relative;
+    opacity: 1;
+  }
+
+  .navbar-toggler::after {
+    position: absolute;
+    content: "";
+    background: black;
+    height: 2px;
+    width: 30px;
+    left: 0px;
+    top: 23px;
+    transition: 0.5s linear;
+    /* transform: rotate(45deg); */
+/* }
+  .navbar-toggler::before {
+    position: absolute;
+    content: "";
+    background: black;
+    height: 2px;
+    width: 30px;
+    left: 0px;
+    bottom: 18px;
+    transition: 0.5s linear;
+    /* transform: translateY(50px) rotate(-45deg); */
+/* }
+
+  .navbar-toggler.activeshow .navbar-toggler-icon {
+    transform: translateX(-20px);
+    opacity: 0 !important;
+  }
+
+  .navbar-toggler.activeshow::after {
+    transform: rotate(45deg);
+  }
+
+  .navbar-toggler.activeshow::before {
+    transform: translateY(24px) rotate(-45deg);
+  }
+}   */
